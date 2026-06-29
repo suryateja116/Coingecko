@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 6px;
+    width: 220px;
+}
+
+button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 15px;
+    width: 520px;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+}
+
+th {
+    width: 170px;
+    background-color: #f2f2f2;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+}
+
+img {
+    width: 60px;
+    height: 60px;
+}
+
+canvas {
+    margin-top: 20px;
+    width: 520px !important;
+    height: 260px !important;
+}
+
+#status {
+    color: blue;
+    font-weight: bold;
+    margin-top: 10px;
+}
